@@ -1,7 +1,7 @@
-:HL["/fairline-preview/_next/static/chunks/3s-57bff05a74.css","style"]
+:HL["/fairline-preview/_next/static/chunks/1o5xb54u6l-zd.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"id","t":"d","k":"b0000000-0000-4000-8000-000000000001","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"backtests","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"app","h":262240,"c":"$Q2"}]]
-0:{"b":"z1iE590_VpUcYqBOdoFVJ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"NvCIzZV5pgDQIiuq7Hq1f","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
