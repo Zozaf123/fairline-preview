@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fairline">
+  <rect width="64" height="64" rx="14" fill="#0E1116"/>
+  <path d="M32 10 L46 30 L32 54 L18 30 Z" fill="none" stroke="#F4F1EA" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="32" y1="30" x2="32" y2="54" stroke="#F4F1EA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="30" r="3" fill="#F4F1EA"/>
+  <line x1="8" y1="38" x2="56" y2="38" stroke="#C9A45C" stroke-width="3" stroke-linecap="round"/>
+</svg>
